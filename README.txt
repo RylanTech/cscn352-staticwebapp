@@ -1,11 +1,17 @@
 STELLAR PIZZA — COMPANY WEBSITE
 
-This is a static company website for CSCN 352 Project 4, Step 1.
-Copy this entire folder to your Windows GUI server. No npm, Node.js,
-database, build step, or internet connection is required to serve it.
+This is a static company website for CSCN 352 Project 4, Step 1,
+built with React + Vite. It compiles to plain static files, so the
+server needs no Node.js, database, or internet connection to serve it.
+
+BUILD
+1. Install Node.js 18+ on your build machine.
+2. Run: npm install
+3. Run: npm run build      (output goes to the dist/ folder)
+   Local development: npm run dev
 
 IIS SETUP
-1. Copy the folder to C:\inetpub\company.
+1. Copy the CONTENTS of dist/ to C:\inetpub\company.
 2. Add an IIS website pointing to that folder (not the assets subfolder).
 3. Set the HTTP binding to port 80 and your team's chosen DNS hostname.
 4. Add a DNS A record for that hostname pointing to the GUI server.
@@ -14,14 +20,18 @@ IIS SETUP
 7. Configure the matching certificate and HTTPS binding separately.
 8. Test from another VM by hostname, including HTTPS certificate trust.
 
-The preview uses http://127.0.0.1:8084 on the Mac only. The preview
+The Vite dev/preview servers run on the Mac only. The preview
 server and its port are not part of the IIS deployment.
 
 CONTENTS
-index.html   — Company homepage, menu, story, and locations
-styles.css   — Responsive layout and bundled font declarations
-script.js    — Original SVG pizza illustrations, filters, detail dialogs
-assets/      — Favicon, local font files, and font licenses
+index.html                    — HTML shell that loads the React app
+src/App.jsx                   — Page sections: hero, menu, story, locations
+src/data.js                   — Pizza, filter, and location content
+src/components/Pizza.jsx      — Original SVG pizza illustrations
+src/components/RecipeDialog.jsx — Pizza detail dialog
+src/styles.css                — Responsive layout and font declarations
+src/assets/                   — Local font files
+public/                       — Favicon and font licenses (copied as-is)
 
 CONTENT AND ASSET NOTES
 Company premise, mission, ingredients, and locations are based on
@@ -31,7 +41,7 @@ those require the separate web applications described in the assignment.
 The wordmark, pizza illustrations, and planet artwork were created in code.
 The document did not contain a usable company logo image.
 Barlow Condensed and DM Sans are distributed under the SIL Open Font License;
-their license files are included in assets/. Original font sources:
+their license files are included in public/. Original font sources:
 https://github.com/google/fonts/tree/main/ofl/barlowcondensed
 https://github.com/google/fonts/tree/main/ofl/dmsans
 

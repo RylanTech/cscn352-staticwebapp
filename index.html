@@ -6,53 +6,10 @@
   <meta name="theme-color" content="#f15a24">
   <meta name="description" content="Stellar Pizza. Interplanetary pizza made with Milky Way dairy, Martian Meats, and signature Splorg. Explore our menu and our kitchens on Mars and Planet Splorget.">
   <title>Stellar Pizza — Good pizza. No earthly limits.</title>
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css">
-  <script src="script.js" defer></script>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
-  <div class="announcement">FRESH FROM THE OVEN. DELIVERED ACROSS THE GALAXY. <span>✦</span> NOW SERVING ALL SIX CORNERS.</div>
-  <header class="header">
-    <a class="brand" href="#" aria-label="Stellar Pizza home"><span class="brand-icon" aria-hidden="true">✦</span><span>STELLAR<span class="brand-bottom">PIZZA</span></span></a>
-    <nav aria-label="Main navigation"><a href="#menu">The menu</a><a href="#story">Our orbit</a><a href="#locations">Find a kitchen <span>↗</span></a></nav>
-    <a class="button small" href="#menu">Find your pizza <span>↗</span></a>
-  </header>
-  <main id="main">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot"></span> YOUR NEIGHBORHOOD. JUST A LITTLE BIGGER.</p>
-        <h1 id="hero-title">Good pizza.<br>No earthly<br><em>limits.</em><svg class="heading-star" viewBox="0 0 80 80" aria-hidden="true"><path d="M40 0 48 28 72 12 55 36 80 40 54 48 68 72 44 55 40 80 32 54 8 68 25 44 0 40 28 32 12 8 36 25Z"/></svg></h1>
-        <p class="intro">Milky Way cheese. The finest Martian Meats. A little Splorg magic. Great ingredients, brought together for a pizza that’s out of this world.</p>
-        <a class="button" href="#menu">Explore the menu <span>↗</span></a>
-        <div class="hero-note"><span class="mini-orbit" aria-hidden="true">◎</span><p>Two home planets.<br><strong>One universal love of pizza.</strong></p></div>
-      </div>
-      <div class="hero-art">
-        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-        <span class="art-star star-one">✦</span><span class="art-star star-two">✧</span><span class="art-star star-three">+</span>
-        <span class="orbit-label">HANDCRAFTED IN OUR CORNER OF THE COSMOS</span>
-        <div class="pizza-main" id="hero-pizza"></div>
-        <div class="round-stamp"><span>100% STELLAR</span><strong>0%<br>ORDINARY</strong><span>INGREDIENTS MATTER</span></div>
-        <div class="art-caption"><span>FIG. 01 — THE MARTIAN CLASSIC</span><span>MADE FOR YOUR ORBIT ↗</span></div>
-      </div>
-    </section>
-    <div class="ticker" aria-label="Our signature ingredients"><span>MILKY WAY DAIRY</span><b>✦</b><span>MARTIAN MEATS</span><b>✦</b><span>FARM-FRESH SPLORG</span><b>✦</b><span>INTERPLANETARY DELIVERY</span><b>✦</b></div>
-    <section class="menu-section section" id="menu" aria-labelledby="menu-heading">
-      <div class="section-top"><div><p class="eyebrow">01 / THE FLIGHT MENU</p><h2 id="menu-heading">Pick your planet.<br>Find your favorite.</h2></div><p>Familiar comfort. Unfamiliar ingredients.<br>Every pizza starts with a little curiosity.</p></div>
-      <div class="menu-toolbar"><div class="filters" role="group" aria-label="Filter pizzas"><button class="filter active" data-filter="all" aria-pressed="true">All pizzas <span>04</span></button><button class="filter" data-filter="meat" aria-pressed="false">Martian Meats</button><button class="filter" data-filter="vegetarian" aria-pressed="false">Plant-powered</button></div><span class="menu-note">CRAFTED ON MARS & SPLORGET</span></div>
-      <div class="pizza-grid">
-        <article class="pizza-card" data-category="meat"><div class="card-art peach"><span class="tag">THE CROWD FAVORITE</span><div class="menu-pizza" data-pizza="classic"></div><span class="card-number">01</span></div><div class="card-title"><h3>The Martian Classic</h3><span>↗</span></div><p>Martian Meats, rich tomato sauce, and a generous orbit of Milky Way mozzarella.</p><button class="details" data-recipe="classic">Meet the pizza <span>+</span></button></article>
-        <article class="pizza-card" data-category="vegetarian"><div class="card-art green"><span class="tag">A TASTE OF OUR HOME PLANET</span><div class="menu-pizza" data-pizza="splorg"></div><span class="card-number">02</span></div><div class="card-title"><h3>The Splorget Special</h3><span>↗</span></div><p>Signature tangy Splorg, leafy greens, and Milky Way cheese. Mountain-grown goodness.</p><button class="details" data-recipe="splorg">Meet the pizza <span>+</span></button></article>
-        <article class="pizza-card" data-category="vegetarian"><div class="card-art yellow"><span class="tag">KEEP IT COSMIC. KEEP IT SIMPLE.</span><div class="menu-pizza" data-pizza="cheese"></div><span class="card-number">03</span></div><div class="card-title"><h3>The Milky Way</h3><span>↗</span></div><p>Our love letter to cheese. Creamy Milky Way dairy, tomato sauce, and fresh herbs.</p><button class="details" data-recipe="cheese">Meet the pizza <span>+</span></button></article>
-        <article class="pizza-card" data-category="meat"><div class="card-art lilac"><span class="tag">THE BEST OF BOTH WORLDS</span><div class="menu-pizza" data-pizza="galaxy"></div><span class="card-number">04</span></div><div class="card-title"><h3>The Galaxy Supreme</h3><span>↗</span></div><p>Martian Meats meet farm-fresh Splorg, with mozzarella to bring the whole galaxy together.</p><button class="details" data-recipe="galaxy">Meet the pizza <span>+</span></button></article>
-      </div>
-      <p class="filter-status sr-only" aria-live="polite"></p>
-    </section>
-    <section class="story-section" id="story" aria-labelledby="story-heading"><div class="story-art" aria-hidden="true"><div class="planet"><span></span><span></span><span></span></div><div class="planet-ring"></div><span class="story-spark">✦</span><p>LOCALLY SOURCED.<br><em>GALACTICALLY SPEAKING.</em></p></div><div class="story-copy"><p class="eyebrow">02 / A LITTLE ABOUT OUR ORBIT</p><h2 id="story-heading">Far-out ingredients.<br>Down-to-earth care.</h2><p>We started with a simple mission: deliver the best pizza to all six corners of the galaxy, with quality service and ingredients you can trust.</p><p>So we go straight to the source. Our Splorg grows high in the cloud-sphere of Splingling Peak. Our Martian Meats come from our neighbors on Mars. And our dairy? Only the Milky Way will do.</p><a class="text-link" href="#locations">Meet our home planets <span>↗</span></a></div></section>
-    <section class="locations-section section" id="locations" aria-labelledby="locations-heading"><div class="section-top"><div><p class="eyebrow">03 / YOUR INTERPLANETARY LOCAL</p><h2 id="locations-heading">Two kitchens.<br>A whole galaxy to feed.</h2></div><p>From our ovens to your orbit.<br>Find where your next favorite begins.</p></div><div class="locations-grid"><article class="location mars"><div class="location-top"><span>01 / ORION SPUR</span><span class="planet-symbol">◉</span></div><h3>Mars</h3><p class="location-name">Hellas Planitia</p><p>A crater-side kitchen, close to our Martian Meats partners. Your home for a classic slice in the Terran System.</p><div class="location-bottom"><span>MARTIAN MEATS · FRESH FROM THE SOURCE</span><span>↗</span></div></article><article class="location splorget"><div class="location-top"><span>02 / PERSEUS ARM</span><span class="planet-symbol">◎</span></div><h3>Planet Splorget</h3><p class="location-name">Splingling Peak</p><p>Our home planet, high in the cloud-sphere. Signature Splorg farms and a kitchen with a view of the cosmos.</p><div class="location-bottom"><span>HOMEGROWN SPLORG · OUR ORIGINAL ORBIT</span><span>↗</span></div></article></div></section>
-    <section class="closing"><span aria-hidden="true">✦</span><h2>However far.<br>Always stellar.</h2><a class="button cream" href="#menu">Find your favorite <span>↗</span></a></section>
-  </main>
-  <footer><a class="footer-wordmark" href="#">STELLAR PIZZA<span>✦</span></a><div class="footer-bottom"><p>Good pizza. No earthly limits.</p><nav aria-label="Footer navigation"><a href="#menu">Menu</a><a href="#story">Our story</a><a href="#locations">Locations</a></nav><p>© <span id="year">2026</span> Stellar Pizza</p></div></footer>
-  <dialog id="recipe-dialog" aria-labelledby="recipe-title"><button class="close-dialog" aria-label="Close pizza details">×</button><p class="eyebrow">FROM OUR OVENS TO YOUR ORBIT</p><h2 id="recipe-title"></h2><p id="recipe-description"></p><h3>What’s on board</h3><ul id="recipe-ingredients"></ul><p class="dialog-note">Explore our signature pizzas here. For orders and ingredient questions, visit your local Stellar Pizza kitchen.</p><button class="button close-action">Back to the menu <span>↗</span></button></dialog>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
 </body>
 </html>
